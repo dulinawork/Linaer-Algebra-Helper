@@ -64,12 +64,16 @@ public class Main {
     // ---------- Week modules (fill these in) ----------
 
     private static void week1() { 
-        Week1.run(sc);
+        Week1.run(sc);   // didnt even need to pass scanner !!! , no needd to pass now 
     
     }
     private static void week2()  { System.out.println("[Week 2 - TODO]"); }
     private static void week3()  { System.out.println("[Week 3 - TODO]"); }
-    private static void week4()  { System.out.println("[Week 4 - TODO]"); }
+    
+    private static void week4()  {
+        Week4.run();
+        
+    }
     private static void week5()  { System.out.println("[Week 5 - TODO]"); }
     private static void week6()  { System.out.println("[Week 6 - TODO]"); }
     private static void week7()  { System.out.println("[Week 7 - TODO]"); }
