@@ -19,15 +19,30 @@ public class Week5 {
 
             switch (choice) {
                 case 1: 
-                    GaussianElimination();  
-                    break;
+                    System.out.println(BOLD + "Gaussian Elimination" + RESET);
+                    System.out.println("=====================Rules to follow=====================");
+                    System.out.println("1> We can Multiply a row by a non-zero scalar.");
+                    System.out.println("2> We can swap two rows.");
+                    System.out.println("3> We can add a multiple of one row to another row.\n");
 
-                case 2:
                     System.out.print("Enter the number of rows: ");
                     int rows = readInt();
                     System.out.print("Enter the number of columns: ");
                     int cols = readInt();
-                    Matrix matrix = Matrix.getMatrixInput(rows, cols);
+
+                    AugmentedMatrix augmentedMatrix = new AugmentedMatrix(rows, cols);
+
+                    System.out.println("Enter the elements of the augmented matrix (" + rows + "x" + cols + "):");
+                    getArgumentInput(augmentedMatrix);
+                    GaussianElimination(augmentedMatrix, rows, cols);  
+                    break;
+
+                case 2:
+                    System.out.print("Enter the number of rows: ");
+                    int row = readInt();
+                    System.out.print("Enter the number of columns: ");
+                    int col = readInt();
+                    Matrix matrix = Matrix.getMatrixInput(row, col);
                     calculateRank(matrix);
                     break;
 
@@ -36,15 +51,15 @@ public class Week5 {
                     int augRows = readInt();
                     System.out.print("Enter the number of columns: ");
                     int augCols = readInt();
-                    AugmentedMatrix augmentedMatrix = new AugmentedMatrix(augRows, augCols);
+                    AugmentedMatrix augmentedMatrix1 = new AugmentedMatrix(augRows, augCols);
                     System.out.println("Enter the elements of the augmented matrix (" + augRows + "x" + augCols + "):");
-                    getArgumentInput(augmentedMatrix);
+                    getArgumentInput(augmentedMatrix1);
                     break;
 
                 case 4:
                     checkLinearIndependence();
                     break;
-                    
+
                 case 0:
                     System.out.println("Returning to the main menu...");
                     break;
@@ -102,22 +117,7 @@ public class Week5 {
     
     // -----------------------------------calculatoins --------------------------- //
 
-    public static void GaussianElimination() {
-        System.out.println(BOLD + "Gaussian Elimination" + RESET);
-        System.out.println("=====================Rules to follow=====================");
-        System.out.println("1> We can Multiply a row by a non-zero scalar.");
-        System.out.println("2> We can swap two rows.");
-        System.out.println("3> We can add a multiple of one row to another row.\n");
-
-        System.out.print("Enter the number of rows: ");
-        int rows = readInt();
-        System.out.print("Enter the number of columns: ");
-        int cols = readInt();
-
-        AugmentedMatrix augmentedMatrix = new AugmentedMatrix(rows, cols);
-
-        System.out.println("Enter the elements of the augmented matrix (" + rows + "x" + cols + "):");
-        getArgumentInput(augmentedMatrix);
+    public static void GaussianElimination(AugmentedMatrix augmentedMatrix,int rows, int cols) {
 
         boolean exit = true;
         while (exit ==true) {
