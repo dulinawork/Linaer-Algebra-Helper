@@ -1,7 +1,7 @@
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class week6 {
+public class Week6 {
 
     private static AugmentedMatrix homogeneousSystem;
     private static int rows;
