@@ -87,7 +87,7 @@ public class Week4 {
         System.out.println("  8.  Scalar Multiplication");
         System.out.println("  9.  Transpose");
         System.out.println(" 10.  Check if 2 Matrices are Inverses");
-        System.out.println("  0.  ");
+        System.out.println("  0.  Retuirn to Main Menu");
         System.out.println("================================================");
         System.out.print("Enter your choice: ");
     }

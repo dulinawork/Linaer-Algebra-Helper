@@ -15,7 +15,7 @@ public class Matrix {
         this.matrix = new double[rows][cols];
     }
 
-    public static Matrix getMatrixInput(int rows, int cols) {
+    public  static Matrix getMatrixInput(int rows, int cols) {
         Matrix matrix = new Matrix(rows, cols);
         System.out.println("Enter the elements of the matrix (" + rows + "x" + cols + "):");
         for (int i = 0; i < rows; i++) {
