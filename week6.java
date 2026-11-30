@@ -122,6 +122,7 @@ public class Week6 {
     //=================================================================//
     //     calculations for week 6                                     //
     //=================================================================//
+    
 
     private static void getHomogeneousSystem(AugmentedMatrix matrix, int rows, int cols) {
         System.out.println("Enter the coefficients for each equation:");

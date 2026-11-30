@@ -81,8 +81,14 @@ public class Main {
     private static void week6()  { 
         Week6.run();
      }
-    private static void week7()  { System.out.println("[Week 7 - TODO]"); }
-    private static void week8()  { System.out.println("[Week 8 - TODO]"); }
+    private static void week7()  { 
+        
+        Week7.run();
+    }
+    
+    private static void week8()  { 
+        Week8.run();
+    }
     private static void week9()  { System.out.println("[Week 9 - TODO]"); }
     private static void week10() { System.out.println("[Week 10 - TODO]"); }
     private static void week11() { System.out.println("[Week 11 - TODO]"); }
